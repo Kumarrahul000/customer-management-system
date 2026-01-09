@@ -1,0 +1,14 @@
+body{margin:0;font-family:Arial;background:#f4f6f9}
+.sidebar{width:200px;height:100vh;background:#343a40;position:fixed;color:#fff;padding:20px}
+.sidebar a{color:#fff;display:block;margin:10px 0;text-decoration:none}
+.main{margin-left:220px;padding:20px}
+.cards{display:flex;gap:20px}
+.card{background:#fff;padding:20px;border-radius:6px;width:150px;text-align:center}
+.login-page{display:flex;justify-content:center;align-items:center;height:100vh}
+.login-box{background:#fff;padding:30px;border-radius:6px;width:300px}
+input,button{width:100%;padding:10px;margin:8px 0}
+button{background:#007bff;color:#fff;border:none}
+table{width:100%;background:#fff;border-collapse:collapse;overflow-x:auto}
+th,td{padding:10px;border:1px solid #ddd}
+.table-container{width:100%;overflow-x:auto;border-radius:8px;box-shadow:0 4px 6px rgba(0,0,0,0.07);margin-bottom:2rem}
+.table-container table{margin-bottom:0;box-shadow:none}
